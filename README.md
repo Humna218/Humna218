@@ -1,16 +1,17 @@
-## Hi there 👋
+# Humna218
 
-<!--
-**Humna218/Humna218** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer portfolio and project repository.
 
-Here are some ideas to get you started:
+## Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MERN-focused developer profile with:
+
+- React and Next.js
+- Node.js and Express
+- MongoDB and PostgreSQL
+- Docker and AWS
+- AI and automation integrations
+
+## About
+
+This repository contains the README and project files for the Humna218 GitHub profile.
